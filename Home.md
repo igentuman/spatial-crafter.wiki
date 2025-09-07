@@ -1,1 +1,1 @@
-Welcome to the spatial-crafter wiki!
+[How to add structure recipes](../How-to-add-new-recipes)
