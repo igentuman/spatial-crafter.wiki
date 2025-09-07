@@ -1,1 +1,1 @@
-[How to add structure recipes](../How-to-add-new-recipes)
+[How to add structure recipes](../wiki/How-to-add-new-recipes)
