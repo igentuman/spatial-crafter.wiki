@@ -25,3 +25,9 @@
   ]
 }
 ```
+
+Additionally you can add translation for structure name in your resource pack:
+
+assets/spatialcrafter/lang/en_us.json
+
+`"mbtool.structure.my_example_structure": "My Example Structure"`
